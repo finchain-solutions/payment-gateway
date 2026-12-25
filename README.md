@@ -1,5 +1,9 @@
 # Payment gateway: reference implementation
 
+[![tests](https://github.com/finchain-solutions/payment-gateway/actions/workflows/tests.yml/badge.svg)](https://github.com/finchain-solutions/payment-gateway/actions/workflows/tests.yml)
+![python](https://img.shields.io/badge/python-3.10%E2%80%933.13-blue)
+![license](https://img.shields.io/badge/license-MIT-green)
+
 [FinChain Solutions](https://finchain-solutions.com/) built this project to show how we handle the
 hard parts of moving money: lost responses, retries, races and reconciliation.
 
